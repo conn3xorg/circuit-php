@@ -144,7 +144,7 @@ variable "install_composer" {
 
 variable "composer_version" {
   type        = string
-  default     = "2.11.3"
+  default     = "2.11.4"
   description = "Composer release to install. Change composer_sha256 with it."
 
   validation {
@@ -155,7 +155,7 @@ variable "composer_version" {
 
 variable "composer_sha256" {
   type        = string
-  default     = "04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec"
+  default     = "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de"
   description = "SHA-256 of composer.phar for composer_version, as published at https://getcomposer.org/download/VERSION/composer.phar.sha256sum."
 
   validation {
